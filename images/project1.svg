@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%" role="img" aria-label="Neural Network &amp; Data Intelligence Dashboard preview">
+  <defs>
+    <linearGradient id="bgGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="blueGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#60a5fa" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="12" fill="url(#bgGrad1)" />
+
+  <!-- Window bar -->
+  <rect x="0" y="0" width="600" height="40" rx="12" fill="#0b1120" />
+  <circle cx="28" cy="20" r="6" fill="#ef4444" />
+  <circle cx="48" cy="20" r="6" fill="#eab308" />
+  <circle cx="68" cy="20" r="6" fill="#22c55e" />
+  <text x="300" y="25" fill="#94a3b8" font-size="12" font-family="monospace" text-anchor="middle">ai_pipeline_v2.py</text>
+
+  <!-- Neural net nodes &amp; connections -->
+  <g stroke="#2563eb" stroke-width="2" opacity="0.6">
+    <line x1="120" y1="110" x2="240" y2="90" />
+    <line x1="120" y1="110" x2="240" y2="180" />
+    <line x1="120" y1="190" x2="240" y2="90" />
+    <line x1="120" y1="190" x2="240" y2="180" />
+    <line x1="120" y1="270" x2="240" y2="180" />
+    <line x1="120" y1="270" x2="240" y2="270" />
+    <line x1="240" y1="90" x2="380" y2="135" />
+    <line x1="240" y1="180" x2="380" y2="135" />
+    <line x1="240" y1="180" x2="380" y2="225" />
+    <line x1="240" y1="270" x2="380" y2="225" />
+    <line x1="380" y1="135" x2="490" y2="180" />
+    <line x1="380" y1="225" x2="490" y2="180" />
+  </g>
+
+  <!-- Input layer nodes -->
+  <circle cx="120" cy="110" r="14" fill="#1e293b" stroke="#60a5fa" stroke-width="3" />
+  <circle cx="120" cy="190" r="14" fill="#1e293b" stroke="#60a5fa" stroke-width="3" />
+  <circle cx="120" cy="270" r="14" fill="#1e293b" stroke="#60a5fa" stroke-width="3" />
+
+  <!-- Hidden layer nodes -->
+  <circle cx="240" cy="90" r="14" fill="#2563eb" />
+  <circle cx="240" cy="180" r="14" fill="#2563eb" />
+  <circle cx="240" cy="270" r="14" fill="#2563eb" />
+
+  <circle cx="380" cy="135" r="14" fill="#2563eb" />
+  <circle cx="380" cy="225" r="14" fill="#2563eb" />
+
+  <!-- Output node -->
+  <circle cx="490" cy="180" r="16" fill="#38bdf8" stroke="#f8fafc" stroke-width="3" />
+
+  <!-- Mini performance metric tag -->
+  <rect x="420" y="295" width="145" height="34" rx="6" fill="#0284c7" fill-opacity="0.2" stroke="#38bdf8" stroke-width="1" />
+  <text x="492" y="317" fill="#38bdf8" font-size="13" font-weight="600" font-family="sans-serif" text-anchor="middle">Accuracy: 98.4%</text>
+</svg>
